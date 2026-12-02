@@ -13,4 +13,8 @@ int main() {
 
   auto l3 = filter(l1, [](int i) { return i % 2 == 0; });
   print(l3);
+
+  int sum = 0;
+  sum = foldl([](int i, int j) { return i + j; }, sum, l1);
+  std::println("Sum = {}", sum);
 }
