@@ -12,7 +12,7 @@ int main() {
     | std::views::transform([](int n){ return n * 2; });
 
   for (int n : consumed_list) {
-    std::print("{} ", n);
+    std::print("({}) ", n);
   }
   std::print("\n");
 
