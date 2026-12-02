@@ -23,12 +23,12 @@ template<typename T> struct viewable_list : List<T> {
 
   // My preferred interface for things like this:
   std::optional<viewable_list> pop_front() {
-    if (empty) return std::nullopt;
+    if (List<T>::empty()) return std::nullopt;
     return List<T>::pop_front();  
   }
 
   std::optional<T> front() {
-    if (empty) return std::nullopt;
+    if (List<T>::empty()) return std::nullopt;
     return List<T>::front();  
   }
 
