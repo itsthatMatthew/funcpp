@@ -53,5 +53,5 @@ template<typename T, typename A, typename F>
 A foldl(F f, A acc, List<T> lst) {
     if (lst.empty())
         return acc;
-    return foldl(f, f(acc, lst.front(), lst.pop_front()));
+    return foldl(f, f(acc, lst.front()), lst.pop_front());
 }
